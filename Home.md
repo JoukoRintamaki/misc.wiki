@@ -57,6 +57,7 @@ sudo echo 'jouko ALL=(ALL) NOPASSWD:ALL' /etc/sudoers.d/jouko
 sudo apt update && sudo apt upgrade
 git config --global user.name ""
 git config --global user.email ""
+git config --global core.editor vim
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
