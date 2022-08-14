@@ -58,6 +58,7 @@ sudo apt update && sudo apt upgrade
 git config --global user.name ""
 git config --global user.email ""
 git config --global core.editor vim
+git config --global init.defaultBranch main
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
