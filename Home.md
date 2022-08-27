@@ -9,6 +9,8 @@
 
 ## WINDOWS
 
+#gpedit.msc\Computer Configuration > Administrative Templates > Windows Components > Remote Desktop Services > Remote Desktop Session Host > Connections\Restrict Remote Desktop Services’ --> Disabled
+
 ```powershell
 #https://winget.run
 #source: winget
