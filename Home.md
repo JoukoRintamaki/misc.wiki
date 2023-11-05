@@ -31,6 +31,7 @@ winget install --id 9P6PMZTM93LR --exact --source msstore --accept-package-agree
 ### Oh My Posh
 
 ```powershell
+Set-PSRepository -Name PSGallery -InstallationPolicy Trusted
 Install-Module -Name Terminal-Icons -Scope CurrentUser
 Install-Module -Name PSReadLine -Scope CurrentUser -Force
 oh-my-posh font install meslo
